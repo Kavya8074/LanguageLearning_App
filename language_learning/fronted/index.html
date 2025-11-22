@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnLingo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🌎 LearnLingo - Language Learning Platform</h1>
+
+  <div id="login-section">
+    <h2>Login / Register</h2>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+    <p id="login-msg"></p>
+  </div>
+
+  <div id="language-section" style="display: none;">
+    <h2>Select Language</h2>
+    <div class="card" onclick="openSubject('english')">🇬🇧 English</div>
+    <div class="card" onclick="openSubject('spanish')">🇪🇸 Spanish</div>
+    <div class="card" onclick="openSubject('hindi')">🇮🇳 Hindi</div>
+    <div class="card" onclick="openSubject('telugu')">🇮🇳 Telugu</div>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div id="subject-section" style="display: none;">
+    <h2 id="subject-title"></h2>
+    <div id="content"></div>
+    <button onclick="backToLanguages()">⬅ Back</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnLingo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Login/Register Section -->
+    <div id="login-section">
+      <h1>LearnLingo - Language Learning Platform</h1>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <div class="buttons">
+        <button onclick="register()">Register</button>
+        <button onclick="login()">Login</button>
+      </div>
+    </div>
+
+    <!-- Language Selection -->
+    <div id="language-section" style="display:none;">
+      <h2>Select a Language</h2>
+      <div class="cards">
+        <div class="card" onclick="openLessons('english')">
+          <h3>English</h3>
+          <p>Learn English Grammar, Vocabulary and Sentences</p>
+        </div>
+        <div class="card" onclick="openLessons('spanish')">
+          <h3>Spanish</h3>
+          <p>Learn Spanish basics, phrases and conversation</p>
+        </div>
+        <div class="card" onclick="openLessons('hindi')">
+          <h3>Hindi</h3>
+          <p>Master Hindi vocabulary and phrases</p>
+        </div>
+        <div class="card" onclick="openLessons('telugu')">
+          <h3>Telugu</h3>
+          <p>Learn Telugu grammar and sentences</p>
+        </div>
+        <div class="card" onclick="openLessons('tamil')">
+          <h3>Tamil</h3>
+          <p>Learn Tamil grammar and sentences</p>
+        </div>
+      </div>
+      <button class="back-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <!-- Lessons List Section -->
+    <div id="lessons-section" style="display:none;">
+      <h2 id="language-title"></h2>
+      <div id="lessons-list"></div>
+      <button class="back-btn" onclick="backToLanguages()">Back</button>
+    </div>
+<!-- Lesson Detail + Quiz Section -->
+<div id="lesson-detail" style="display:none;">
+  <h2 id="lesson-title"></h2>
+  <p id="lesson-content"></p>
+  <div id="quiz-section"></div>
+  <button class="back-btn" onclick="backToLessons()">Back to Lessons</button>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
